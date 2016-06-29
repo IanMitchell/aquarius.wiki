@@ -28,7 +28,7 @@ Commands have several different class variables assigned to them - `name`, `log`
 * **Client** - The Aquarius Client object. You can find more about the Client API on the official [Discord.js documentation](http://discordjs.readthedocs.io/en/latest/docs_client.html).
 * **Settings** - A reference to the settings framework (see the Settings page).
 
-The `helpMessage` function is called whenever someone types `.help [your command name]`. The super method returns some default information which you can then expand on (for instance, you can add a usage or example section). If you don't need to add anything you can remove the method from your command file.
+The `helpMessage` function is called whenever someone types `.help [your command name]`. The super method returns some default information which you can then expand on (for instance, you can add a usage or example section). If you don't need to add anything you can remove the method from your command file. A [Discord.js Server object](http://discordjs.readthedocs.io/en/latest/docs_server.html) is passed in to signify what server the help request originated from.
 
 The `message` function is called every time a message is sent in a Discord channel the bot is in. The message object comes from Discord.js - you can [read about it here](http://discordjs.readthedocs.io/en/latest/docs_message.html). Aquarius provides a framework to allow you to easily parse and interact with the message and Discord API - other pages cover the main areas.
 
