@@ -1,9 +1,0 @@
-The permission utilities live in `src/util/permissions.js` and contain the following methods. Each method parameter takes in [Discord.js](http://discordjs.readthedocs.io/en/latest/) objects unless otherwise specified (ie, a `server` parameter should be a Discord.js Server object and a `user` parameter takes in a Discord.js User object):
-
-* `isBotOwner(user)`: Returns `true` if the user is running the bot. Returns `false` otherwise. For Aquarius, this would trigger true only if Ian Mitchell's Discord User is passed in. For local development builds you can set `OWNER_ID` in the `.env` file to have it trigger on your account.
-* `isServerAdmin(server, user)`: Returns `true` if the user created the Discord Server. Returns `false` otherwise.
-* `isServerModerator(server, user)`: Returns `true` if the user owns the bot, owns the server, or has a `Aquarius Mod` role. Returns `false` otherwise.
-* `isServerMuted(server, user)`: Returns `true` if the user has the `Aquarius Muted` role. Returns `false` otherwise.
-* `hasPermission(server, user, command)`: Returns `true` if the user can use the command and `false` otherwise. Generally not needed for Commands (Aquarius handles this step automatically). `command` is an object that extends the `Command` class and is an instance of anything in `src/commands`.
-
-**Note:** For the role based methods (`isServerModerator` and `isServerMuted`) the utilities will trigger on the bot's name and server nickname rather than Aquarius. For example, if your bot is named Jenkins the roles will need to be `Jenkins Mod` and `Jenkins Muted` instead. If your bot has the nickname Jeeves on a server, these functions will trigger on `Jeeves Mod` and `Jeeves Muted` as well.
