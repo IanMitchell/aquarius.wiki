@@ -1,5 +1,11 @@
-You'll first need to [create a bot](https://discordapp.com/developers/applications/) and add the bot to a development server.
+> **Visual Studio Code**
 
+> The repository is setup to work well with Visual Studio Code. You can add breakpoints and run the "Launch Aquarius" task to start the bot in "Debug" mode. Many of the core APIs also have JSDoc integrations for VS Code's intellisence.
+
+> You can definitely still use your editor of choice, but if you haven't used VS Code before it's worth giving it a shot!
+
+
+You'll first need to [create a bot](https://discordapp.com/developers/applications/) and add the bot to a development server.
 
 ## Node.js
 

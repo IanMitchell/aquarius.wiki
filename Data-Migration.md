@@ -1,3 +1,15 @@
+## Version 2 -> Version 3 Migration (MongoDB -> PostgreSQL)
+
+> There and back again, a Discord Bot Tale
+
+We haven't officially moved back to PostgreSQL yet, but when we do the final import script will be posted below.
+
+```javascript
+// TODO!
+```
+
+## Version 1 -> Version 2 Migration (PostgreSQL -> MongoDB)
+
 Due to usage patterns on the official bot not all of the tables were migrated over. The following script converts data from the PostgreSQL table to the Cosmos table:
 
 ```javascript
