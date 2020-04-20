@@ -15,6 +15,20 @@ $ kubectl scale deployment aquarius --replicas=1
 
 Scaling down and then scaling up effectively restarts the Node.js application, restarting and reconnecting Aquarius.
 
+#### Viewing Logs
+
+To tail logs run
+
+```bash
+$ kubectl logs -f --selector app=aquarius
+```
+
+If you need to view previous logs (for instance, in the case of a crash) you can run
+
+```bash
+$ kubectl logs --tail=50 -f --selector app=aquarius
+```
+
 ## Other Hosts
 
 Aquarius runs perfectly fine on other hosts as well. You just need the environmental variables configured - after that, initialize the bot with
