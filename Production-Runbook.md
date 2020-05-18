@@ -1,3 +1,5 @@
+## Deployment Hooks
+
 ## Digital Ocean
 
 Aquarius runs on Digital Ocean through Kubernetes. After each commit on the `master` branch a [GitHub Action](https://github.com/IanMitchell/aquarius/actions?query=workflow%3ADeploy) runs that deploys the bot via Kubernetes.
