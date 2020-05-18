@@ -7,14 +7,20 @@ You'll first need to [create a bot](https://discordapp.com/developers/applicatio
 I'll call out some optional recommendations here - you don't need any of this in order to develop and run Aquarius, but I promise it helps!
 
 
-**Visual Studio Code**
+#### Visual Studio Code
+
+Link: [https://code.visualstudio.com/](https://code.visualstudio.com/)
+
 The repository is setup to work well with Visual Studio Code. You can add breakpoints and run the "Launch Aquarius" task to start the bot in "Debug" mode. Many of the core APIs also have JSDoc integrations for VS Code's intellisense.
 
 You can definitely still use your editor of choice, but if you haven't used VS Code before it's worth giving it a shot!
 
 When you open the Aquarius codebase in VS Code the editor will prompt you to install recommneded plugins and use some recommended settings.
 
-[**Volta**](https://volta.sh/)
+#### Volta
+
+Link: [https://volta.sh/](https://volta.sh/)
+
 Volta is a useful tool to manage your node version and global packages. This isn't necessary, but it will help keep Aquarius isolated from other development projects you are working on. I'll call out how to use it in the sections below.
 
 ## Node.js
