@@ -2,6 +2,10 @@
 
 You'll first need to [create a bot](https://discordapp.com/developers/applications/) and add the bot to a development server.
 
+## GitHub Codespaces
+
+TODO!
+
 ## Environment Recommendations
 
 I'll call out some optional recommendations here - you don't need any of this in order to develop and run Aquarius, but I promise it helps!
