@@ -2,9 +2,11 @@
 
 You'll first need to [create a bot](https://discordapp.com/developers/applications/) and add the bot to a development server.
 
-## GitHub Codespaces
+### Easy Mode: GitHub Codespaces and Remote Containers
 
-TODO!
+Aquarius has a devcontainer that allows GitHub Codespaces and Visual Studio Code to create a VM that comes preconfigured with everything you need to get up and running. The only thing you need to do is create a `.env` file and then you're done!
+
+GitHub Codespaces will configure everything for you automatically. For VS Code, [install the extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) and open the cloned repository. It will ask if you want to open the folder in a container - say yes.
 
 ## Environment Recommendations
 
@@ -56,7 +58,9 @@ If you get a `node-gyp` error you might need to install Python 2.7.
 
 ## PostgreSQL
 
-TODO!
+You'll need to install PostgreSQL on your system and get it up and running. Once it's done, add the connection string to `.env` under `DATABASE_URL`. Then tell Aquarius to setup the database with:
+
+    $ npm run db:create
 
 ## Environmental Variables
 
