@@ -9,6 +9,20 @@ FROM
 	analytic_events
 ```
 
+## Most active users
+
+```sql
+SELECT
+	context ->> 'userId' AS userId,
+	count(context ->> 'userId') AS value
+FROM
+	analytic_events
+GROUP BY
+	userId
+ORDER BY
+	value DESC
+```
+
 ## Most popular commands
 
 ```sql
